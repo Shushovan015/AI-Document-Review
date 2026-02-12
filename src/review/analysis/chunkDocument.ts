@@ -18,7 +18,7 @@ export function chunkDocument(content: string): Chunk[] {
     const end = start + text.length;
 
     chunks.push({
-      id: `chunk-${index}`,
+      id: `chunk-${hashString(text)}`,
       start,
       end,
       text,

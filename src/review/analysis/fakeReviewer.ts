@@ -1,4 +1,3 @@
-// src/review/fakeReviewer.ts
 import type { Chunk } from "../../domain/Chunk";
 import type { ReviewResult } from "../../domain/ReviewResult";
 import type { ReviewSeverity } from "../../domain/ReviewComment";
